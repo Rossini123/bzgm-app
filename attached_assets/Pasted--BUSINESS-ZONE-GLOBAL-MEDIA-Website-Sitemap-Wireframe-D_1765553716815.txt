@@ -1,0 +1,1657 @@
+# 🎬 BUSINESS ZONE GLOBAL MEDIA
+## Website Sitemap & Wireframe Documentation
+
+**Version**: 1.0  
+**Date**: December 2025  
+**Project**: Business Zone Global Media Website  
+**Purpose**: Complete sitemap and wireframe specifications for development
+
+---
+
+## 📋 TABLE OF CONTENTS
+
+1. [Site Architecture](#site-architecture)
+2. [Navigation Structure](#navigation-structure)
+3. [Page Wireframes](#page-wireframes)
+4. [Component Library](#component-library)
+5. [Mobile Responsive Views](#mobile-responsive-views)
+6. [User Flows](#user-flows)
+7. [Design Specifications](#design-specifications)
+
+---
+
+## 🗂️ SITE ARCHITECTURE
+
+```
+BUSINESS ZONE GLOBAL MEDIA
+│
+├── 🏠 HOME
+│   ├── Hero Section
+│   ├── Social Proof Strip
+│   ├── What We Do Best (3 Pillars)
+│   ├── Featured Projects
+│   ├── Client Testimonials
+│   └── Newsletter Signup
+│
+├── 👤 ABOUT
+│   ├── The Vision
+│   ├── Meet the Founder
+│   ├── Our Approach
+│   └── Why Choose Us
+│
+├── 💼 SERVICES
+│   ├── Overview
+│   ├── Videography Services
+│   │   ├── Brand Story Films
+│   │   ├── Event Coverage
+│   │   ├── Wedding Cinematography
+│   │   ├── Documentary Projects
+│   │   └── Music Videos
+│   ├── Photography Services
+│   │   ├── Corporate & Branding
+│   │   ├── Cultural & Heritage
+│   │   ├── Event Photography
+│   │   └── Travel & Adventure
+│   ├── Specialized Offerings
+│   └── Package Comparison
+│
+├── 🎨 PORTFOLIO
+│   ├── Portfolio Grid (Filterable)
+│   ├── Project Case Studies
+│   │   ├── Commercial Projects
+│   │   ├── Cultural Projects
+│   │   ├── Wedding Projects
+│   │   ├── Travel Projects
+│   │   └── Event Projects
+│   └── "My Culture My Heritage" Initiative
+│
+├── 📅 BOOKING
+│   ├── Step 1: Choose Service
+│   ├── Step 2: Select Date
+│   ├── Step 3: Customize Package
+│   ├── Step 4: Contact Info
+│   └── Step 5: Payment
+│
+├── 📰 THE LENS (Blog)
+│   ├── Blog Home
+│   ├── Photography Tips
+│   ├── Behind the Scenes
+│   ├── Client Spotlights
+│   ├── Cultural Stories
+│   └── Industry Insights
+│
+├── 📞 CONTACT
+│   ├── Contact Form
+│   ├── Direct Contact Info
+│   ├── Location Map
+│   └── Social Media Links
+│
+└── 📄 LEGAL & INFO
+    ├── FAQ
+    ├── Pricing Guide
+    ├── Terms & Conditions
+    └── Privacy Policy
+```
+
+---
+
+## 🧭 NAVIGATION STRUCTURE
+
+### Primary Navigation (Desktop)
+```
+┌─────────────────────────────────────────────────────────────────────┐
+│  [LOGO]        HOME   ABOUT   SERVICES   PORTFOLIO   BLOG   CONTACT │
+│                                                    [BOOK NOW BUTTON] │
+└─────────────────────────────────────────────────────────────────────┘
+```
+
+### Mobile Navigation (Hamburger Menu)
+```
+┌──────────────────┐
+│ [LOGO]      [≡]  │
+└──────────────────┘
+
+When opened:
+┌──────────────────┐
+│ [×] MENU         │
+├──────────────────┤
+│ HOME             │
+│ ABOUT            │
+│ SERVICES      [>]│
+│ PORTFOLIO     [>]│
+│ BLOG             │
+│ CONTACT          │
+│                  │
+│ [BOOK NOW]       │
+│                  │
+│ [Social Icons]   │
+└──────────────────┘
+```
+
+### Footer Navigation
+```
+┌───────────────────────────────────────────────────────────────────┐
+│  BUSINESS ZONE GLOBAL MEDIA                                       │
+│  Stories Worth Telling. Moments Worth Keeping.                    │
+│                                                                   │
+│  SERVICES          PORTFOLIO         COMPANY          CONNECT     │
+│  Videography       Commercial        About Us         Instagram   │
+│  Photography       Cultural          Our Story        YouTube     │
+│  Drone             Weddings          FAQ               TikTok     │
+│  Editing           Travel            Blog              WeChat     │
+│  Consulting        Events            Careers           WhatsApp   │
+│                                                                   │
+│  📧 hello@bzgm.media  |  📱 +[Number]  |  📍 [Studio Address]    │
+│                                                                   │
+│  Newsletter: [Email Input ──────────────] [SUBSCRIBE]             │
+│                                                                   │
+│  © 2025 Business Zone Global Media. All rights reserved.          │
+│  Terms | Privacy | Sitemap                                        │
+└───────────────────────────────────────────────────────────────────┘
+```
+
+---
+
+## 📐 PAGE WIREFRAMES
+
+### 1. HOMEPAGE WIREFRAME
+
+```
+┌─────────────────────────────────────────────────────────────────────┐
+│                        NAVIGATION BAR                               │
+└─────────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────────┐
+│                                                                     │
+│              HERO SECTION - Full Screen Video/Image                 │
+│                                                                     │
+│                    Stories Worth Telling.                           │
+│                   Moments Worth Keeping.                            │
+│                                                                     │
+│    Award-winning photography & videography that captures the        │
+│    soul of your story—from corporate brands to cultural movements.  │
+│                                                                     │
+│              [VIEW OUR WORK]    [START YOUR PROJECT]                │
+│                                                                     │
+│    Featured in [Publication] | 500+ Projects | 98% Satisfaction     │
+│                                                                     │
+└─────────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────────┐
+│             SOCIAL PROOF STRIP - Client Logos                       │
+│   [Logo 1]  [Logo 2]  [Logo 3]  [Logo 4]  [Logo 5]  [Logo 6]       │
+│   Trusted by 50+ businesses, creators, and cultural organizations   │
+└─────────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────────┐
+│                      WHAT WE DO BEST                                │
+│                                                                     │
+│  ┌──────────────┐    ┌──────────────┐    ┌──────────────┐         │
+│  │   📸 ICON    │    │   🎥 ICON    │    │   🌍 ICON    │         │
+│  │              │    │              │    │              │         │
+│  │   Cultural   │    │  Commercial  │    │  Adventure   │         │
+│  │  & Heritage  │    │   & Brand    │    │  & Travel    │         │
+│  │ Storytelling │    │ Videography  │    │    Media     │         │
+│  │              │    │              │    │              │         │
+│  │ Documenting  │    │  Cinematic   │    │    Epic      │         │
+│  │ traditions,  │    │  campaigns   │    │ landscapes,  │         │
+│  │ celebrating  │    │  that convert│    │  authentic   │         │
+│  │  diversity   │    │   viewers    │    │ experiences  │         │
+│  │              │    │              │    │              │         │
+│  │  [VIEW MORE] │    │  [VIEW MORE] │    │  [VIEW MORE] │         │
+│  └──────────────┘    └──────────────┘    └──────────────┘         │
+└─────────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────────┐
+│                     FEATURED PROJECTS                               │
+│                                                                     │
+│  ┌─────────┐  ┌─────────┐  ┌─────────┐  ┌─────────┐  ┌─────────┐ │
+│  │ [Image] │  │ [Image] │  │ [Image] │  │ [Image] │  │ [Image] │ │
+│  │         │  │         │  │         │  │         │  │         │ │
+│  │ Project │  │ Project │  │ Project │  │ Project │  │ Project │ │
+│  │ Title 1 │  │ Title 2 │  │ Title 3 │  │ Title 4 │  │ Title 5 │ │
+│  │ Client  │  │ Client  │  │ Client  │  │ Client  │  │ Client  │ │
+│  └─────────┘  └─────────┘  └─────────┘  └─────────┘  └─────────┘ │
+│                                                                     │
+│                   [VIEW FULL PORTFOLIO]                             │
+└─────────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────────┐
+│                    CLIENT TESTIMONIALS                              │
+│                                                                     │
+│  ┌───────────────────────────────────────────────────────────────┐ │
+│  │  "Business Zone Global Media transformed our brand story       │ │
+│  │   into a cinematic masterpiece. Our engagement increased       │ │
+│  │   by 300% after launching the campaign."                       │ │
+│  │                                                                 │ │
+│  │   [Photo]  John Smith, CEO, Tech Company                       │ │
+│  └───────────────────────────────────────────────────────────────┘ │
+│                                                                     │
+│              [< Previous]  ● ○ ○  [Next >]                          │
+└─────────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────────┐
+│           JOIN 1,000+ CREATIVES IN OUR COMMUNITY                    │
+│                                                                     │
+│   Get insider tips, exclusive project showcases, and early          │
+│   access to workshops                                               │
+│                                                                     │
+│   📧 [Enter your email ────────────────]  [SUBSCRIBE]               │
+│                                                                     │
+│   🎁 Free gift: "7 Secrets to Cinematic Storytelling" guide        │
+└─────────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────────┐
+│                          FOOTER                                     │
+└─────────────────────────────────────────────────────────────────────┘
+```
+
+---
+
+### 2. ABOUT PAGE WIREFRAME
+
+```
+┌─────────────────────────────────────────────────────────────────────┐
+│                        NAVIGATION BAR                               │
+└─────────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────────┐
+│                     PAGE HEADER WITH IMAGE                          │
+│                                                                     │
+│                         Our Story                                   │
+│              Where Vision Meets Craftsmanship                       │
+│                                                                     │
+└─────────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────────┐
+│                         THE VISION                                  │
+│                                                                     │
+│   We believe every business has a story. Every culture has          │
+│   wisdom. Every moment has meaning.                                 │
+│                                                                     │
+│   [Left Column: Image]        [Right Column: Text]                  │
+│   ┌──────────────────┐       What started as a passion for         │
+│   │                  │       capturing fleeting moments evolved     │
+│   │   [Founder       │       into a mission: to tell stories that  │
+│   │    Working       │       matter, preserve cultures that inspire,│
+│   │     Image]       │       and create visual narratives that     │
+│   │                  │       transcend language barriers.           │
+│   │                  │                                              │
+│   └──────────────────┘       With a background in computer science  │
+│                              and AI, we bring technical excellence   │
+│                              to every frame...                       │
+└─────────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────────┐
+│                     MEET THE FOUNDER                                │
+│                                                                     │
+│   ┌──────────┐                                                      │
+│   │          │   [Name]                                             │
+│   │ [Photo]  │   Founder & Chief Storyteller                        │
+│   │          │                                                      │
+│   └──────────┘   • Award-winning photographer & videographer        │
+│                  • Computer Science & AI background                 │
+│                  • 500+ successful projects across 3 continents     │
+│                  • Creator of "My Culture My Heritage" initiative   │
+│                                                                     │
+│   "I don't just capture images—I preserve legacies, amplify voices, │
+│   and create connections through visual storytelling."              │
+└─────────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────────┐
+│                      OUR APPROACH                                   │
+│           How We Transform Your Vision Into Reality                 │
+│                                                                     │
+│   ┌──────────┐  →  ┌──────────┐  →  ┌──────────┐  →  ┌──────────┐│
+│   │    1.    │     │    2.    │     │    3.    │     │    4.    ││
+│   │ DISCOVER │     │  DESIGN  │     │ DELIVER  │     │ DELIGHT  ││
+│   │          │     │          │     │          │     │          ││
+│   │Understanding│  │ Crafting │     │Capturing │     │Exceeding ││
+│   │   your   │     │   the    │     │    &     │     │expectations││
+│   │  vision  │     │ creative │     │producing │     │          ││
+│   │          │     │ strategy │     │          │     │          ││
+│   └──────────┘     └──────────┘     └──────────┘     └──────────┘│
+└─────────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────────┐
+│                      WHY CHOOSE US                                  │
+│                                                                     │
+│   ✓ Technical Excellence                                           │
+│     AI-enhanced editing workflows, cinema-grade equipment           │
+│                                                                     │
+│   ✓ Cultural Authenticity                                          │
+│     Deep respect for heritage, traditions, and diverse narratives   │
+│                                                                     │
+│   ✓ Proven Results                                                 │
+│     98% client satisfaction, 500+ projects, measurable impact       │
+│                                                                     │
+│   ✓ End-to-End Service                                             │
+│     From initial concept to final delivery and beyond               │
+│                                                                     │
+│                  [READY TO WORK TOGETHER?]                          │
+└─────────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────────┐
+│                          FOOTER                                     │
+└─────────────────────────────────────────────────────────────────────┘
+```
+
+---
+
+### 3. SERVICES PAGE WIREFRAME
+
+```
+┌─────────────────────────────────────────────────────────────────────┐
+│                        NAVIGATION BAR                               │
+└─────────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────────┐
+│                     PAGE HEADER                                     │
+│                                                                     │
+│              Professional Media Production                          │
+│                  for Every Vision                                   │
+│                                                                     │
+│    From intimate moments to grand campaigns, we deliver             │
+│    exceptional visual storytelling tailored to your needs.          │
+└─────────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────────┐
+│              🎬 VIDEOGRAPHY SERVICES                                │
+│                                                                     │
+│  ┌──────────────────────────────────────────────────────────────┐  │
+│  │ 📹 Brand Story Films                    Starting at $2,500+  │  │
+│  │ Tell your company's story with cinematic impact                │  │
+│  │ [LEARN MORE] [VIEW EXAMPLES]                                   │  │
+│  └──────────────────────────────────────────────────────────────┘  │
+│                                                                     │
+│  ┌──────────────────────────────────────────────────────────────┐  │
+│  │ 🎊 Event Coverage                       Starting at $1,200+  │  │
+│  │ Conferences, product launches, galas captured professionally   │  │
+│  │ [LEARN MORE] [VIEW EXAMPLES]                                   │  │
+│  └──────────────────────────────────────────────────────────────┘  │
+│                                                                     │
+│  ┌──────────────────────────────────────────────────────────────┐  │
+│  │ 💍 Wedding Cinematography               Starting at $3,000+  │  │
+│  │ Cinematic wedding films that last forever                      │  │
+│  │ [LEARN MORE] [VIEW EXAMPLES]                                   │  │
+│  └──────────────────────────────────────────────────────────────┘  │
+│                                                                     │
+│  ┌──────────────────────────────────────────────────────────────┐  │
+│  │ 📽️ Documentary Projects                      Custom Pricing   │  │
+│  │ Long-form storytelling with depth and authenticity             │  │
+│  │ [LEARN MORE] [VIEW EXAMPLES]                                   │  │
+│  └──────────────────────────────────────────────────────────────┘  │
+│                                                                     │
+│  ┌──────────────────────────────────────────────────────────────┐  │
+│  │ 🎵 Music Videos                         Starting at $1,800+  │  │
+│  │ Creative visuals that amplify your sound                       │  │
+│  │ [LEARN MORE] [VIEW EXAMPLES]                                   │  │
+│  └──────────────────────────────────────────────────────────────┘  │
+│                                                                     │
+│                  [VIEW VIDEOGRAPHY PORTFOLIO]                       │
+└─────────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────────┐
+│              📷 PHOTOGRAPHY SERVICES                                │
+│                                                                     │
+│  ┌──────────────────────────────────────────────────────────────┐  │
+│  │ 👔 Corporate & Branding                  Starting at $800+   │  │
+│  │ Headshots, team photos, workspace imagery                      │  │
+│  │ [LEARN MORE] [VIEW EXAMPLES]                                   │  │
+│  └──────────────────────────────────────────────────────────────┘  │
+│                                                                     │
+│  ┌──────────────────────────────────────────────────────────────┐  │
+│  │ 🌏 Cultural & Heritage                  Starting at $1,000+  │  │
+│  │ Traditional ceremonies, festivals, cultural documentation      │  │
+│  │ [LEARN MORE] [VIEW EXAMPLES]                                   │  │
+│  └──────────────────────────────────────────────────────────────┘  │
+│                                                                     │
+│  ┌──────────────────────────────────────────────────────────────┐  │
+│  │ 🎉 Event Photography                     Starting at $600+   │  │
+│  │ Full-day coverage with professionally edited gallery           │  │
+│  │ [LEARN MORE] [VIEW EXAMPLES]                                   │  │
+│  └──────────────────────────────────────────────────────────────┘  │
+│                                                                     │
+│  ┌──────────────────────────────────────────────────────────────┐  │
+│  │ ✈️ Travel & Adventure                        Custom Pricing   │  │
+│  │ Destination shoots that capture the spirit of exploration      │  │
+│  │ [LEARN MORE] [VIEW EXAMPLES]                                   │  │
+│  └──────────────────────────────────────────────────────────────┘  │
+│                                                                     │
+│                  [VIEW PHOTOGRAPHY PORTFOLIO]                       │
+└─────────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────────┐
+│              ✨ SPECIALIZED OFFERINGS                               │
+│                                                                     │
+│  • Aerial Drone Footage - Add-on from $400+                        │
+│  • Post-Production & Editing - From $300                           │
+│  • Media Consulting - $150/hour (Strategy, content planning)       │
+│  • Workshop Facilitation - Group rates available                   │
+└─────────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────────┐
+│                   PACKAGE COMPARISON                                │
+│                                                                     │
+│  ┌──────────┬──────────────┬──────────────┬──────────────┐         │
+│  │ FEATURE  │    BASIC     │ PROFESSIONAL │   PREMIUM    │         │
+│  ├──────────┼──────────────┼──────────────┼──────────────┤         │
+│  │Duration  │   2 hours    │   4 hours    │   Full day   │         │
+│  ├──────────┼──────────────┼──────────────┼──────────────┤         │
+│  │Deliverables│    20      │      50      │     100+     │         │
+│  ├──────────┼──────────────┼──────────────┼──────────────┤         │
+│  │Turnaround│   7 days     │   5 days     │    3 days    │         │
+│  ├──────────┼──────────────┼──────────────┼──────────────┤         │
+│  │Revisions │      1       │      2       │  Unlimited   │         │
+│  ├──────────┼──────────────┼──────────────┼──────────────┤         │
+│  │Raw Files │      ✗       │      ✗       │      ✓       │         │
+│  ├──────────┼──────────────┼──────────────┼──────────────┤         │
+│  │Drone     │      ✗       │    Add-on    │      ✓       │         │
+│  ├──────────┼──────────────┼──────────────┼──────────────┤         │
+│  │ PRICE    │   $600       │   $1,500     │   $3,500+    │         │
+│  └──────────┴──────────────┴──────────────┴──────────────┘         │
+│                                                                     │
+│              [GET CUSTOM QUOTE] [BOOK NOW]                          │
+└─────────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────────┐
+│                   CUSTOM PROJECTS                                   │
+│                                                                     │
+│   Have a unique vision? We create bespoke media solutions for:      │
+│                                                                     │
+│   • Cultural documentaries preserving heritage                      │
+│   • Multi-platform brand campaigns                                 │
+│   • 360° virtual tours for real estate                             │
+│   • Educational content & e-learning materials                     │
+│   • Social impact storytelling                                     │
+│                                                                     │
+│              [DISCUSS YOUR PROJECT]                                 │
+└─────────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────────┐
+│                          FOOTER                                     │
+└─────────────────────────────────────────────────────────────────────┘
+```
+
+---
+
+### 4. PORTFOLIO PAGE WIREFRAME
+
+```
+┌─────────────────────────────────────────────────────────────────────┐
+│                        NAVIGATION BAR                               │
+└─────────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────────┐
+│                     PAGE HEADER                                     │
+│                                                                     │
+│                      Our Work                                       │
+│          Stories We've Told. Moments We've Captured.                │
+└─────────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────────┐
+│                    FILTER BAR                                       │
+│                                                                     │
+│  [ALL]  [COMMERCIAL]  [CULTURAL]  [WEDDINGS]  [TRAVEL]  [EVENTS]   │
+│                                                                     │
+│  Sort by: [Most Recent ▼]              View: [Grid] [List]         │
+└─────────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────────┐
+│                    PORTFOLIO GRID                                   │
+│                                                                     │
+│  ┌────────────┐  ┌────────────┐  ┌────────────┐  ┌────────────┐   │
+│  │  [Image]   │  │  [Image]   │  │  [Image]   │  │  [Image]   │   │
+│  │            │  │            │  │            │  │            │   │
+│  │  Project   │  │  Project   │  │  Project   │  │  Project   │   │
+│  │  Title 1   │  │  Title 2   │  │  Title 3   │  │  Title 4   │   │
+│  │  Client    │  │  Client    │  │  Client    │  │  Client    │   │
+│  │  Category  │  │  Category  │  │  Category  │  │  Category  │   │
+│  └────────────┘  └────────────┘  └────────────┘  └────────────┘   │
+│                                                                     │
+│  ┌────────────┐  ┌────────────┐  ┌────────────┐  ┌────────────┐   │
+│  │  [Image]   │  │  [Image]   │  │  [Image]   │  │  [Image]   │   │
+│  │            │  │            │  │            │  │            │   │
+│  │  Project   │  │  Project   │  │  Project   │  │  Project   │   │
+│  │  Title 5   │  │  Title 6   │  │  Title 7   │  │  Title 8   │   │
+│  │  Client    │  │  Client    │  │  Client    │  │  Client    │   │
+│  │  Category  │  │  Category  │  │  Category  │  │  Category  │   │
+│  └────────────┘  └────────────┘  └────────────┘  └────────────┘   │
+│                                                                     │
+│  ┌────────────┐  ┌────────────┐  ┌────────────┐  ┌────────────┐   │
+│  │  [Image]   │  │  [Image]   │  │  [Image]   │  │  [Image]   │   │
+│  │            │  │            │  │            │  │            │   │
+│  │  Project   │  │  Project   │  │  Project   │  │  Project   │   │
+│  │  Title 9   │  │  Title 10  │  │  Title 11  │  │  Title 12  │   │
+│  │  Client    │  │  Client    │  │  Client    │  │  Client    │   │
+│  │  Category  │  │  Category  │  │  Category  │  │  Category  │   │
+│  └────────────┘  └────────────┘  └────────────┘  └────────────┘   │
+│                                                                     │
+│              [LOAD MORE PROJECTS]                                   │
+└─────────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────────┐
+│          FEATURED INITIATIVE - "My Culture My Heritage"             │
+│                                                                     │
+│  ┌──────────────┐                                                   │
+│  │              │   My Culture My Heritage                          │
+│  │  [Featured   │   Annual Photography Competition                  │
+│  │   Image]     │                                                   │
+│  │              │   Celebrating diversity, preserving traditions,   │
+│  └──────────────┘   amplifying voices from around the world.        │
+│                                                                     │
+│                     [VIEW COMPETITION]  [SUBMIT ENTRY]              │
+└─────────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────────┐
+│                          FOOTER                                     │
+└─────────────────────────────────────────────────────────────────────┘
+```
+
+---
+
+### 5. PROJECT CASE STUDY PAGE WIREFRAME
+
+```
+┌─────────────────────────────────────────────────────────────────────┐
+│                        NAVIGATION BAR                               │
+└─────────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────────┐
+│                                                                     │
+│              HERO IMAGE/VIDEO - Full Width                          │
+│                                                                     │
+│              Project Title: [Brand Launch Campaign]                 │
+│              Client: [Company Name]                                 │
+│              Category: Commercial | Videography                     │
+│                                                                     │
+└─────────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────────┐
+│  [< Back to Portfolio]                                              │
+│                                                                     │
+│  PROJECT OVERVIEW                                                   │
+│                                                                     │
+│  ┌────────────────────┐     ┌──────────────────────────────────┐   │
+│  │  THE BRIEF         │     │  PROJECT DETAILS                 │   │
+│  │                    │     │                                  │   │
+│  │  [Client's needs   │     │  Client: Company Name            │   │
+│  │   and objectives]  │     │  Industry: Technology            │   │
+│  │                    │     │  Duration: 3 months              │   │
+│  │                    │     │  Deliverables: 5 videos, 50 photos│  │
+│  │                    │     │  Team Size: 4 people             │   │
+│  └────────────────────┘     └──────────────────────────────────┘   │
+└─────────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────────┐
+│  OUR APPROACH                                                       │
+│                                                                     │
+│  [Detailed description of strategy, creative direction, execution]  │
+│                                                                     │
+│  Key Challenges:                                                    │
+│  • Challenge 1                                                      │
+│  • Challenge 2                                                      │
+│  • Challenge 3                                                      │
+│                                                                     │
+│  Our Solution:                                                      │
+│  [Description of how you overcame challenges]                       │
+└─────────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────────┐
+│  PROJECT GALLERY                                                    │
+│                                                                     │
+│  ┌─────────────────────────────────────────────────────────────┐   │
+│  │                  [Large Featured Image 1]                    │   │
+│  └─────────────────────────────────────────────────────────────┘   │
+│                                                                     │
+│  ┌───────────────────┐  ┌───────────────────┐                      │
+│  │   [Image 2]       │  │   [Image 3]       │                      │
+│  └───────────────────┘  └───────────────────┘                      │
+│                                                                     │
+│  ┌─────────────────────────────────────────────────────────────┐   │
+│  │                  [Video Embed]                               │   │
+│  └─────────────────────────────────────────────────────────────┘   │
+│                                                                     │
+│  ┌────────┐ ┌────────┐ ┌────────┐ ┌────────┐                       │
+│  │[Image4]│ │[Image5]│ │[Image6]│ │[Image7]│                       │
+│  └────────┘ └────────┘ └────────┘ └────────┘                       │
+└─────────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────────┐
+│  THE RESULT                                                         │
+│                                                                     │
+│  ┌────────────┐  ┌────────────┐  ┌────────────┐                    │
+│  │    300%    │  │   50,000   │  │     5      │                    │
+│  │ Engagement │  │   Reach    │  │   Awards   │                    │
+│  │  Increase  │  │  Achieved  │  │    Won     │                    │
+│  └────────────┘  └────────────┘  └────────────┘                    │
+│                                                                     │
+│  [Detailed description of impact and outcomes]                      │
+└─────────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────────┐
+│  CLIENT TESTIMONIAL                                                 │
+│                                                                     │
+│  "Business Zone Global Media exceeded every expectation. Their      │
+│   attention to detail, creative vision, and professional execution  │
+│   transformed our brand launch into an unforgettable campaign."     │
+│                                                                     │
+│   [Photo]  Jane Doe, Marketing Director, Company Name              │
+└─────────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────────┐
+│  RELATED PROJECTS                                                   │
+│                                                                     │
+│  ┌──────────┐  ┌──────────┐  ┌──────────┐  ┌──────────┐           │
+│  │ [Image]  │  │ [Image]  │  │ [Image]  │  │ [Image]  │           │
+│  │          │  │          │  │          │  │          │           │
+│  │ Project  │  │ Project  │  │ Project  │  │ Project  │           │
+│  │ Title A  │  │ Title B  │  │ Title C  │  │ Title D  │           │
+│  └──────────┘  └──────────┘  └──────────┘  └──────────┘           │
+└─────────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────────┐
+│               READY FOR YOUR OWN SUCCESS STORY?                     │
+│                                                                     │
+│                    [START YOUR PROJECT]                             │
+└─────────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────────┐
+│                          FOOTER                                     │
+└─────────────────────────────────────────────────────────────────────┘
+```
+
+---
+
+### 6. BOOKING PAGE WIREFRAME
+
+```
+┌─────────────────────────────────────────────────────────────────────┐
+│                        NAVIGATION BAR                               │
+└─────────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────────┐
+│                     PAGE HEADER                                     │
+│                                                                     │
+│                  Book Your Session                                  │
+│            Let's Create Something Amazing Together                  │
+│                                                                     │
+│            Progress: [●]───○───○───○───○                            │
+│                    Step 1 of 5                                      │
+└─────────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────────┐
+│  STEP 1: CHOOSE YOUR SERVICE                                        │
+│                                                                     │
+│  ┌────────────────────┐  ┌────────────────────┐                    │
+│  │   📹 VIDEOGRAPHY   │  │   📷 PHOTOGRAPHY   │                    │
+│  │                    │  │                    │                    │
+│  │ ○ Brand Films      │  │ ○ Corporate        │                    │
+│  │ ○ Event Coverage   │  │ ○ Cultural         │                    │
+│  │ ○ Weddings         │  │ ○ Events           │                    │
+│  │ ○ Documentaries    │  │ ○ Travel           │                    │
+│  │ ○ Music Videos     │  │ ○ Portraits        │                    │
+│  └────────────────────┘  └────────────────────┘                    │
+│                                                                     │
+│  ┌────────────────────┐                                             │
+│  │  ✨ SPECIALIZED    │                                             │
+│  │                    │                                             │
+│  │ ○ Drone Footage    │                                             │
+│  │ ○ Post-Production  │                                             │
+│  │ ○ Consulting       │                                             │
+│  │ ○ Custom Project   │                                             │
+│  └────────────────────┘                                             │
+│                                                                     │
+│                      [CONTINUE]                                     │
+└─────────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────────┐
+│  STEP 2: SELECT DATE & DURATION                                     │
+│                                                                     │
+│  ┌─────────────────────────────────────────────────────────────┐   │
+│  │               DECEMBER 2025                                  │   │
+│  │   SUN  MON  TUE  WED  THU  FRI  SAT                          │   │
+│  │         1    2    3    4    5    6                           │   │
+│  │    7    8    9   10   11   12   13                           │   │
+│  │   14   15   16   17   18   19   20                           │   │
+│  │   21   22   23   24   25   26   27                           │   │
+│  │   28   29   30   31                                          │   │
+│  │                                                              │   │
+│  │  ● Available    ○ Booked    ◐ Limited                       │   │
+│  └─────────────────────────────────────────────────────────────┘   │
+│                                                                     │
+│  Duration:                                                          │
+│  ○ Half Day (4 hours) - $XXX                                        │
+│  ○ Full Day (8 hours) - $XXX                                        │
+│  ○ Multi-Day - Custom Quote                                         │
+│                                                                     │
+│  Preferred Time:                                                    │
+│  [Morning ▼]  [Start Time: 09:00 ▼]                                │
+│                                                                     │
+│              [BACK]  [CONTINUE]                                     │
+└─────────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────────┐
+│  STEP 3: CUSTOMIZE YOUR PACKAGE                                     │
+│                                                                     │
+│  Base Package: [Professional Photography - $1,500]                  │
+│                                                                     │
+│  Add-Ons:                                                           │
+│  ☐ Aerial Drone Footage (+$400)                                     │
+│  ☐ Additional Editing (+$200)                                       │
+│  ☐ Rush Delivery - 24hrs (+$300)                                    │
+│  ☐ Raw Files Access (+$150)                                         │
+│  ☐ Behind-the-Scenes Video (+$250)                                  │
+│  ☐ Extra Team Member (+$300)                                        │
+│                                                                     │
+│  Special Requests / Notes:                                          │
+│  ┌────────────────────────────────────────────────────────────┐    │
+│  │                                                             │    │
+│  │  [Text area for custom requests]                           │    │
+│  │                                                             │    │
+│  └────────────────────────────────────────────────────────────┘    │
+│                                                                     │
+│  ┌──────────────────────────────────┐                              │
+│  │  PACKAGE SUMMARY                 │                              │
+│  │                                  │                              │
+│  │  Base Package:        $1,500     │                              │
+│  │  Drone Footage:       +$400      │                              │
+│  │  Rush Delivery:       +$300      │                              │
+│  │  ────────────────────────────    │                              │
+│  │  Total:               $2,200     │                              │
+│  │                                  │                              │
+│  │  50% Deposit Due:     $1,100     │                              │
+│  │  Balance Due:         $1,100     │                              │
+│  └──────────────────────────────────┘                              │
+│                                                                     │
+│              [BACK]  [CONTINUE]                                     │
+└─────────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────────┐
+│  STEP 4: YOUR INFORMATION                                           │
+│                                                                     │
+│  Full Name: [___________________________]                           │
+│                                                                     │
+│  Email: [___________________________]                               │
+│                                                                     │
+│  Phone: [___________________________]                               │
+│                                                                     │
+│  WeChat ID: [___________________________] (Optional)                │
+│                                                                     │
+│  Company/Organization: [___________________________] (Optional)     │
+│                                                                     │
+│  Event Location/Venue:                                              │
+│  [___________________________]                                      │
+│                                                                     │
+│  How did you hear about us?                                         │
+│  [Select ▼]                                                         │
+│                                                                     │
+│  Project Vision / Goals:                                            │
+│  ┌────────────────────────────────────────────────────────────┐    │
+│  │                                                             │    │
+│  │  Tell us about your vision for this project...             │    │
+│  │                                                             │    │
+│  └────────────────────────────────────────────────────────────┘    │
+│                                                                     │
+│  ☐ I agree to the Terms & Conditions and Cancellation Policy        │
+│  ☐ Subscribe to newsletter for exclusive tips and offers            │
+│                                                                     │
+│              [BACK]  [CONTINUE TO PAYMENT]                          │
+└─────────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────────┐
+│  STEP 5: SECURE PAYMENT                                             │
+│                                                                     │
+│  ┌──────────────────────────────────┐                              │
+│  │  BOOKING SUMMARY                 │                              │
+│  │                                  │                              │
+│  │  Service: Professional Photo     │                              │
+│  │  Date: December 20, 2025         │                              │
+│  │  Duration: Full Day              │                              │
+│  │  Add-ons: Drone, Rush            │                              │
+│  │                                  │                              │
+│  │  Total: $2,200                   │                              │
+│  │  Paying Today: $1,100 (50%)      │                              │
+│  └──────────────────────────────────┘                              │
+│                                                                     │
+│  Payment Method:                                                    │
+│                                                                     │
+│  ┌────────┐ ┌────────┐ ┌────────┐ ┌────────┐                       │
+│  │ [VISA] │ │[Alipay]│ │[WeChat]│ │[UnionP]│                       │
+│  └────────┘ └────────┘ └────────┘ └────────┘                       │
+│                                                                     │
+│  Card Information:                                                  │
+│  Card Number: [____-____-____-____]                                │
+│  Expiry: [MM/YY]  CVV: [___]                                        │
+│  Name on Card: [___________________________]                        │
+│                                                                     │
+│  Billing Address:                                                   │
+│  [___________________________]                                      │
+│  [___________________________]                                      │
+│                                                                     │
+│  🔒 Secure Checkout | Your information is encrypted                 │
+│                                                                     │
+│  ☐ Save payment method for future bookings                          │
+│                                                                     │
+│              [BACK]  [COMPLETE BOOKING]                             │
+└─────────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────────┐
+│  CONFIRMATION                                                       │
+│                                                                     │
+│              ✓ Booking Confirmed!                                   │
+│                                                                     │
+│  Thank you for choosing Business Zone Global Media!                 │
+│                                                                     │
+│  Confirmation #: BZGM-2025-001234                                   │
+│                                                                     │
+│  What's Next:                                                       │
+│  ✓ Confirmation email sent to your inbox                            │
+│  ✓ Pre-shoot questionnaire will arrive in 2 days                    │
+│  ✓ We'll contact you 3 days before your shoot                       │
+│                                                                     │
+│  ┌──────────────────────────────────┐                              │
+│  │  [Download Receipt]              │                              │
+│  │  [Add to Calendar]               │                              │
+│  │  [View Preparation Guide]        │                              │
+│  └──────────────────────────────────┘                              │
+│                                                                     │
+│  Questions? Contact us:                                             │
+│  📧 hello@bzgm.media | 📱 [Phone] | 💬 WeChat: [ID]                 │
+│                                                                     │
+│              [RETURN TO HOME]                                       │
+└─────────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────────┐
+│                          FOOTER                                     │
+└─────────────────────────────────────────────────────────────────────┘
+```
+
+---
+
+### 7. CONTACT PAGE WIREFRAME
+
+```
+┌─────────────────────────────────────────────────────────────────────┐
+│                        NAVIGATION BAR                               │
+└─────────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────────┐
+│                     PAGE HEADER                                     │
+│                                                                     │
+│                    Let's Connect                                    │
+│         Have a project in mind? We'd love to hear from you.         │
+└─────────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────────┐
+│  ┌────────────────────────────┐  ┌─────────────────────────────┐   │
+│  │   CONTACT FORM             │  │   GET IN TOUCH              │   │
+│  │                            │  │                             │   │
+│  │  Your Name:                │  │  📧 Email                   │   │
+│  │  [___________________]     │  │  hello@bzgm.media           │   │
+│  │                            │  │                             │   │
+│  │  Email:                    │  │  📱 Phone / WhatsApp        │   │
+│  │  [___________________]     │  │  +[Your Number]             │   │
+│  │                            │  │  [QR Code]                  │   │
+│  │  Phone:                    │  │                             │   │
+│  │  [___________________]     │  │  💬 WeChat                  │   │
+│  │                            │  │  [Your WeChat ID]           │   │
+│  │  I'm interested in:        │  │  [QR Code]                  │   │
+│  │  [Select Service ▼]        │  │                             │   │
+│  │                            │  │  📍 Studio Location         │   │
+│  │  Project Budget:           │  │  [Your Address]             │   │
+│  │  [Select Range ▼]          │  │  [City, Country]            │   │
+│  │                            │  │                             │   │
+│  │  Preferred Contact:        │  │  🕐 Hours                   │   │
+│  │  ○ Email  ○ Phone          │  │  By appointment             │   │
+│  │  ○ WeChat ○ WhatsApp       │  │  Response: <24 hours        │   │
+│  │                            │  │                             │   │
+│  │  Your Message:             │  │  ────────────────────       │   │
+│  │  ┌────────────────────┐   │  │                             │   │
+│  │  │                    │   │  │  FOLLOW US                  │   │
+│  │  │                    │   │  │                             │   │
+│  │  │                    │   │  │  [Instagram] [YouTube]      │   │
+│  │  │                    │   │  │  [TikTok] [LinkedIn]        │   │
+│  │  └────────────────────┘   │  │  [Facebook] [WeChat]        │   │
+│  │                            │  │                             │   │
+│  │  [SEND MESSAGE]            │  │                             │   │
+│  └────────────────────────────┘  └─────────────────────────────┘   │
+└─────────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────────┐
+│                    LOCATION MAP                                     │
+│                                                                     │
+│  ┌─────────────────────────────────────────────────────────────┐   │
+│  │                                                              │   │
+│  │              [Google Maps Embed]                             │   │
+│  │                                                              │   │
+│  └─────────────────────────────────────────────────────────────┘   │
+│                                                                     │
+│              [GET DIRECTIONS]                                       │
+└─────────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────────┐
+│                     QUICK LINKS                                     │
+│                                                                     │
+│  Need something specific?                                           │
+│                                                                     │
+│  [📅 Book a Session]  [💰 View Pricing]  [❓ Read FAQs]             │
+│  [📁 View Portfolio]  [📧 Partnership Inquiries]                    │
+└─────────────────────────────────────────────────────────────────────┘
+
+┌─────────────────────────────────────────────────────────────────────┐
+│                          FOOTER                                     │
+└─────────────────────────────────────────────────────────────────────┘
+```
+
+---
+
+## 🧩 COMPONENT LIBRARY
+
+### Reusable Components
+
+#### 1. **CTA Button**
+```
+┌─────────────────────┐
+│   [Primary Text]    │  ← Primary CTA (Gold/Black)
+└─────────────────────┘
+
+┌─────────────────────┐
+│   [Secondary Text]  │  ← Secondary CTA (Outline)
+└─────────────────────┘
+```
+
+#### 2. **Service Card**
+```
+┌──────────────────────┐
+│   [Icon/Image]       │
+│                      │
+│   Service Title      │
+│   Brief description  │
+│   Starting at $XXX   │
+│                      │
+│   [Learn More]       │
+└──────────────────────┘
+```
+
+#### 3. **Portfolio Card**
+```
+┌──────────────────────┐
+│                      │
+│   [Hover Overlay]    │
+│                      │
+│   Project Title      │
+│   Client Name        │
+│   Category           │
+│                      │
+└──────────────────────┘
+```
+
+#### 4. **Testimonial Card**
+```
+┌──────────────────────────────────┐
+│  "Quote text here..."            │
+│                                  │
+│  [Photo] Name                    │
+│          Title, Company          │
+│                                  │
+│  ★★★★★                          │
+└──────────────────────────────────┘
+```
+
+#### 5. **Newsletter Signup**
+```
+┌────────────────────────────────────────┐
+│  Join Our Community                    │
+│  Get exclusive tips & early access     │
+│                                        │
+│  [Email Input ─────] [SUBSCRIBE]       │
+│                                        │
+│  🎁 Free guide with signup             │
+└────────────────────────────────────────┘
+```
+
+#### 6. **Progress Indicator (Booking)**
+```
+[●]───○───○───○───○
+ 1    2   3   4   5
+```
+
+#### 7. **Trust Badge**
+```
+┌─────────────┐
+│  🔒 SECURE  │
+│  CHECKOUT   │
+└─────────────┘
+```
+
+---
+
+## 📱 MOBILE RESPONSIVE VIEWS
+
+### Mobile Homepage Structure
+
+```
+┌──────────────────┐
+│ [LOGO]      [≡]  │  ← Sticky header
+├──────────────────┤
+│                  │
+│   HERO IMAGE     │
+│                  │
+│  Stories Worth   │
+│  Telling         │
+│                  │
+│  [VIEW WORK]     │
+│  [START PROJECT] │
+│                  │
+├──────────────────┤
+│  Social Proof    │
+│  [Logo] [Logo]   │
+├──────────────────┤
+│                  │
+│  📸 Cultural     │
+│  Storytelling    │
+│                  │
+│  Description...  │
+│  [LEARN MORE]    │
+│                  │
+├──────────────────┤
+│                  │
+│  🎥 Commercial   │
+│  Videography     │
+│                  │
+│  Description...  │
+│  [LEARN MORE]    │
+│                  │
+├──────────────────┤
+│                  │
+│  🌍 Travel       │
+│  Media           │
+│                  │
+│  Description...  │
+│  [LEARN MORE]    │
+│                  │
+├──────────────────┤
+│  Featured Work   │
+│                  │
+│  [Swipe Cards]   │
+│  ← →             │
+│                  │
+├──────────────────┤
+│  Testimonials    │
+│                  │
+│  [Swipe Cards]   │
+│  ← →             │
+│                  │
+├──────────────────┤
+│  Newsletter      │
+│  [Email Input]   │
+│  [SUBSCRIBE]     │
+│                  │
+├──────────────────┤
+│     FOOTER       │
+└──────────────────┘
+```
+
+### Mobile Navigation Menu
+
+```
+┌──────────────────┐
+│ [×]         MENU │
+├──────────────────┤
+│                  │
+│  HOME            │
+│                  │
+│  ABOUT           │
+│                  │
+│  SERVICES     [>]│
+│                  │
+│  PORTFOLIO    [>]│
+│                  │
+│  BLOG            │
+│                  │
+│  CONTACT         │
+│                  │
+│ ──────────────── │
+│                  │
+│  [BOOK NOW]      │
+│                  │
+│ ──────────────── │
+│                  │
+│  [IG] [YT] [TT]  │
+│  [LI] [WC] [WA]  │
+│                  │
+└──────────────────┘
+```
+
+### Mobile Portfolio Grid
+
+```
+┌──────────────────┐
+│  [Filter: All ▼] │
+├──────────────────┤
+│                  │
+│  ┌────────────┐  │
+│  │  [Image]   │  │
+│  │            │  │
+│  │  Project 1 │  │
+│  │  Client    │  │
+│  └────────────┘  │
+│                  │
+│  ┌────────────┐  │
+│  │  [Image]   │  │
+│  │            │  │
+│  │  Project 2 │  │
+│  │  Client    │  │
+│  └────────────┘  │
+│                  │
+│  [Load More]     │
+│                  │
+└──────────────────┘
+```
+
+### Mobile Booking Flow
+
+```
+┌──────────────────┐
+│  STEP 1 OF 5     │
+│  [●]○○○○         │
+├──────────────────┤
+│                  │
+│  Choose Service  │
+│                  │
+│  ○ Videography   │
+│  ○ Photography   │
+│  ○ Specialized   │
+│                  │
+│  [CONTINUE]      │
+│                  │
+└──────────────────┘
+
+Each step stacks vertically
+with clear progress indicator
+```
+
+---
+
+## 🔄 USER FLOWS
+
+### Flow 1: Discovery to Booking
+
+```
+Homepage
+   │
+   ├→ View Featured Projects → Portfolio Page
+   │                              │
+   │                              └→ View Case Study
+   │                                    │
+   │                                    └→ [Start Your Project] → Booking
+   │
+   ├→ "What We Do" Section → Services Page
+   │                            │
+   │                            └→ Choose Package → Booking
+   │
+   └→ [Book Now] Button → Booking Page
+                             │
+                             ├→ Choose Service
+                             ├→ Select Date
+                             ├→ Customize
+                             ├→ Enter Info
+                             └→ Payment → Confirmation
+```
+
+### Flow 2: Content Consumer Journey
+
+```
+Homepage
+   │
+   ├→ Newsletter Signup
+   │     │
+   │     └→ Receive Welcome Email
+   │           │
+   │           └→ Click Blog Link
+   │                 │
+   │                 └→ Read Articles
+   │                       │
+   │                       └→ Engage with CTAs → Services/Contact
+   │
+   └→ Blog Section
+         │
+         ├→ Read Tips
+         ├→ Watch BTS Videos
+         └→ [Work With Us] CTA → Contact
+```
+
+### Flow 3: Portfolio Exploration
+
+```
+Portfolio Page
+   │
+   ├→ Filter by Category
+   │     │
+   │     └→ Browse Projects
+   │           │
+   │           └→ Click Project
+   │                 │
+   │                 ├→ View Case Study
+   │                 ├→ See Results
+   │                 └→ [Start Your Project] → Booking
+   │
+   └→ "My Culture My Heritage"
+         │
+         ├→ View Competition
+         ├→ See Past Winners
+         └→ [Submit Entry] or [Contact]
+```
+
+### Flow 4: Quick Information Seeker
+
+```
+Any Page
+   │
+   ├→ FAQ Link (Footer)
+   │     │
+   │     └→ Find Answer
+   │           │
+   │           ├→ Satisfied → Exit
+   │           └→ Need More → Contact
+   │
+   ├→ Pricing Guide
+   │     │
+   │     └→ Review Packages
+   │           │
+   │           └→ [Get Quote] → Contact/Booking
+   │
+   └→ Contact Page
+         │
+         ├→ Fill Form
+         ├→ Direct Message (WeChat/WhatsApp)
+         └→ Call/Email
+```
+
+---
+
+## 🎨 DESIGN SPECIFICATIONS
+
+### Color Palette
+
+```
+PRIMARY COLORS:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+■ Pure Black    #000000    Headers, primary text
+□ Pure White    #FFFFFF    Background, secondary text
+● Gold Accent   #D4AF37    CTAs, highlights, luxury elements
+■ Dark Gray     #333333    Body text, secondary elements
+□ Light Gray    #F5F5F5    Backgrounds, sections
+
+ACCENT COLORS:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+■ Success Green #28A745    Confirmations, success states
+■ Warning Red   #DC3545    Errors, urgent notices
+■ Info Blue     #17A2B8    Links, informational elements
+```
+
+### Typography Scale
+
+```
+HEADINGS:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+H1: 48px / 60px line-height  Bold  (Hero titles)
+H2: 36px / 48px line-height  Bold  (Section headers)
+H3: 28px / 36px line-height  SemiBold
+H4: 24px / 32px line-height  SemiBold
+H5: 20px / 28px line-height  Medium
+H6: 18px / 24px line-height  Medium
+
+BODY TEXT:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Large:   18px / 28px  Regular
+Normal:  16px / 24px  Regular
+Small:   14px / 20px  Regular
+Caption: 12px / 18px  Regular
+
+FONT FAMILIES:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Headings: 'Montserrat', sans-serif
+Body:     'Inter', sans-serif
+Accent:   'Playfair Display', serif (optional elegant touch)
+```
+
+### Spacing System
+
+```
+MARGIN/PADDING SCALE:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+xs:  4px
+sm:  8px
+md:  16px
+lg:  24px
+xl:  32px
+2xl: 48px
+3xl: 64px
+4xl: 96px
+
+SECTION SPACING:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Desktop: 96px between major sections
+Tablet:  64px between major sections
+Mobile:  48px between major sections
+```
+
+### Grid System
+
+```
+DESKTOP (1200px+):
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+12-column grid
+Column width: Flexible
+Gutter: 24px
+Max width: 1400px centered
+
+TABLET (768px - 1199px):
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+8-column grid
+Gutter: 16px
+Padding: 32px sides
+
+MOBILE (< 768px):
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+4-column grid or full width
+Gutter: 16px
+Padding: 16px sides
+```
+
+### Button Styles
+
+```
+PRIMARY BUTTON:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Background: #D4AF37 (Gold)
+Text: #000000 (Black)
+Padding: 16px 32px
+Border-radius: 4px
+Font: 16px Bold
+Hover: Darken 10%
+
+SECONDARY BUTTON:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Background: Transparent
+Border: 2px solid #000000
+Text: #000000
+Padding: 16px 32px
+Border-radius: 4px
+Hover: Fill #000000, Text #FFFFFF
+
+TEXT LINK:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Text: #333333
+Underline on hover
+Font: 16px Regular
+```
+
+### Card Styles
+
+```
+STANDARD CARD:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Background: #FFFFFF
+Border: 1px solid #E0E0E0
+Border-radius: 8px
+Padding: 24px
+Shadow: 0 2px 8px rgba(0,0,0,0.1)
+Hover: Shadow increases
+
+IMAGE CARD:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Image: Full width, aspect-ratio 16:9
+Overlay: Dark gradient on hover
+Text: White, bottom-aligned
+Transition: 0.3s ease
+```
+
+### Image Specifications
+
+```
+HERO IMAGES:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Resolution: 2400x1350px minimum
+Format: WebP with JPG fallback
+Optimization: <500KB
+
+PORTFOLIO IMAGES:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Thumbnail: 600x400px
+Full size: 1920x1080px
+Format: WebP with JPG fallback
+Lazy loading: Enabled
+
+CLIENT LOGOS:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Size: 200x100px
+Format: SVG or PNG
+Grayscale: Preferred
+Hover: Color/Opacity change
+
+ICONS:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Format: SVG
+Size: 48x48px standard
+Stroke: 2px
+Style: Outlined or minimal filled
+```
+
+### Animation Guidelines
+
+```
+PAGE TRANSITIONS:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Duration: 0.3s
+Easing: cubic-bezier(0.4, 0.0, 0.2, 1)
+
+HOVER EFFECTS:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Duration: 0.2s
+Easing: ease-in-out
+Scale: 1.05x for cards
+Opacity: 0.8 for images
+
+SCROLL ANIMATIONS:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Fade in: Elements appear as scrolled into view
+Slide up: 20px translate-y
+Duration: 0.6s
+Stagger: 0.1s between elements
+```
+
+### Responsive Breakpoints
+
+```
+BREAKPOINT SYSTEM:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+xs:  < 576px   (Mobile portrait)
+sm:  576px     (Mobile landscape)
+md:  768px     (Tablet portrait)
+lg:  992px     (Tablet landscape / Small desktop)
+xl:  1200px    (Desktop)
+2xl: 1400px    (Large desktop)
+
+COMMON ADJUSTMENTS:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+< 768px:  Single column layouts
+          Hamburger menu
+          Stacked cards
+          Reduced font sizes
+
+768px-1199px: 2-column layouts
+              Condensed spacing
+              Touch-friendly buttons
+
+1200px+:  Full multi-column grids
+          Expanded white space
+          Hover interactions
+```
+
+---
+
+## 📋 DEVELOPMENT NOTES
+
+### Technical Stack Recommendations
+
+```
+FRONTEND:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Framework: React.js or Next.js
+Styling: Tailwind CSS or styled-components
+Animation: Framer Motion or GSAP
+Forms: React Hook Form + Yup validation
+
+BACKEND:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+CMS: WordPress, Sanity, or Contentful
+Booking: Custom API or Calendly integration
+Payment: Stripe + WeChat Pay + Alipay
+Email: SendGrid or Mailchimp
+
+HOSTING:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Platform: Vercel, Netlify, or AWS
+CDN: Cloudflare
+Images: Cloudinary or Imgix
+Domain: [yourdomain].com
+```
+
+### Performance Targets
+
+```
+LIGHTHOUSE SCORES:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Performance:   > 90
+Accessibility: > 95
+Best Practices: > 95
+SEO:           > 95
+
+PAGE SPEED:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+First Contentful Paint: < 1.5s
+Time to Interactive:    < 3.0s
+Largest Contentful Paint: < 2.5s
+Cumulative Layout Shift: < 0.1
+```
+
+### SEO Specifications
+
+```
+META TAGS (Per Page):
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Title: 50-60 characters
+Description: 150-160 characters
+Keywords: 10-15 relevant terms
+OG Image: 1200x630px
+
+STRUCTURED DATA:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+Schema.org markup for:
+- LocalBusiness
+- Service
+- Review
+- BreadcrumbList
+- FAQPage
+```
+
+### Accessibility Requirements
+
+```
+WCAG 2.1 AA COMPLIANCE:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+✓ Color contrast ratio 4.5:1 minimum
+✓ Keyboard navigation support
+✓ Screen reader compatibility
+✓ Alt text for all images
+✓ ARIA labels where needed
+✓ Focus indicators visible
+✓ Semantic HTML structure
+✓ Form validation messages
+```
+
+---
+
+## 📦 DELIVERABLES CHECKLIST
+
+```
+DESIGN PHASE:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+□ Sitemap approved
+□ Wireframes reviewed
+□ High-fidelity mockups
+□ Component library defined
+□ Style guide documented
+□ Mobile designs completed
+□ Interactive prototypes
+
+DEVELOPMENT PHASE:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+□ Frontend development
+□ Backend/CMS integration
+□ Booking system functional
+□ Payment gateway integrated
+□ Contact forms working
+□ Portfolio filterable
+□ Blog system operational
+□ Mobile responsive
+□ Cross-browser tested
+
+CONTENT PHASE:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+□ Homepage copy finalized
+□ About page written
+□ Services descriptions complete
+□ Portfolio uploaded (30+ projects)
+□ Blog posts (10+ initial)
+□ Legal pages (Terms, Privacy)
+□ FAQ section populated
+□ Newsletter templates
+
+PRE-LAUNCH:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+□ SEO audit completed
+□ Performance optimization
+□ Security review
+□ Analytics installed
+□ Forms tested
+□ Links verified
+□ 404 page designed
+□ Backup systems in place
+
+LAUNCH:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+□ Domain configured
+□ SSL certificate installed
+□ Google Search Console
+□ Google My Business
+□ Social media links active
+□ Email signatures updated
+□ Launch announcement ready
+```
+
+---
+
+## 🎯 NEXT STEPS
+
+1. **Review & Approve** this sitemap and wireframe structure
+2. **Prioritize Pages** - Which to build first?
+3. **Content Creation** - Start writing copy for key pages
+4. **Visual Assets** - Gather photos, videos, logos
+5. **Choose Tech Stack** - React/WordPress/Custom?
+6. **Set Timeline** - When do you want to launch?
+7. **Budget Allocation** - Design, development, hosting costs
+
+---
+
+**Document Version**: 1.0  
+**Last Updated**: December 12, 2025  
+**Created by**: Claude (Anthropic)  
+**For**: Business Zone Global Media
+
+---
+
+*This document serves as the complete blueprint for your website. Use it to guide designers, developers, and content creators. Update as needed throughout the project.*
